@@ -1,8 +1,4 @@
-{% extends 'base.html.twig' %}
-{% block stylesheets %}
-    {{ parent() }}
-{% endblock %}
-{% block body %}
+
     <div class="container margin_scroll">
         <div class="row justify-content-center">
             <div class="col-lg-6 box-form">
@@ -62,5 +58,3 @@
             </div>
         </div>
     </div>
-{% endblock %}
-© 2019 GitHub, Inc.
