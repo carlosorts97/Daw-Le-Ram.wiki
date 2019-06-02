@@ -1,12 +1,10 @@
-{% extends 'base.html.twig' %}
 
-{% block error %}{% endblock %}
 
-{% block body %}
+
     <div class="container margin_scroll signika">
         <h3 class="">Mis Articulos</h3>
     </div>
-    {% for size in sizes %}
+
         <div class="container mt-5 mb-5 border-bottom">
             <div class="row">
                 <div class="col-lg-6 text-center">
@@ -24,4 +22,3 @@
             </div>
         </div>
     {% endfor %}
-{% endblock %}
