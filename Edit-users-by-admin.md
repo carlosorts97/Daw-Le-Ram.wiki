@@ -1,0 +1,46 @@
+
+  
+    <style type="text/css">
+        body {
+        }
+        table{
+            width: 500px;
+            margin-left: 50px;
+        }
+        td{
+            border-bottom: 1px solid grey;
+            padding:5px;
+        }
+        #new{
+            margin-left: 50px;
+            margin-bottom: 50px;
+        }
+        .bg-dark{
+            color:white;
+        }
+    </style>
+
+
+    {% if is_granted("ROLE_ADMIN") %}
+        <div id="new" class="margin_scroll">
+            <h1>Users Administration</h1>
+            <a class="btn btn-success" href="{{ path('app_createUser')}}">Nuevo Usuario</a>
+        </div>
+
+        <table>
+            <tr class="bg-dark">
+                <td>Email<td>
+                <td>Username<td>
+                <td></td>
+                <td></td>
+            </tr>
+            
+                <tr>
+                    <td> {{ user.username }}<td>
+                    <td> {{ user.email }}<td>
+                    <td><a class="btn btn-secondary" href="{{ path('app_user_edit',{'id':user.id} )}}">Edit</a></td>
+                    <td><a class="btn btn-danger" href="{{ path('app_user_delete',{'id':user.id} )}}" onclick="return confirm('¿Esta seguro que desea eliminar este usuario?')">X</a></td>
+                </tr>
+            
+        </table>
+ 
